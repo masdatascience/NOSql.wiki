@@ -46,11 +46,11 @@ El objetivo es aplicar las sentencias de MongoDB para resolver los siguientes ej
 <br> **5.** Escriba una consulta para mostrar todos los restaurantes que se encuentra en el barrio Bronx 
 <br> **6.** Escriba una consulta para mostrar los primeros 10 restaurantes que se encuentran en el distrito Bronx.  
 <br> **7.** Escriba una consulta para mostrar los siguientes 10 restaurantes después de omitir los primeros 10 que se encuentran en el barrio Bronx   
-<br> **8.** Escribe una consulta para encontrar los restaurantes que obtuvieron una puntuación de más de 90
-<br> **9.** Escribe una consulta para encontrar los restaurantes que obtuvieron una puntuación, más de 80 pero menos de 100. 
-<br> **10.** Escriba una consulta para encontrar los restaurantes que se encuentran en el valor de latitud menor que -95.754168.
-<br> **11.** Escriba una consulta para encontrar los restaurantes que no preparan ninguna cocina de "estadounidense" y su puntaje de calificación más de 70 y una latitud menor que -65.754168. Ir al editor 
-<br> **12.** Escriba una consulta para encontrar los restaurantes que no preparan ninguna cocina de 'estadounidense' y obtuvo una puntuación de más de 70 y ubicada en la longitud menor de -65.754168.  (No use el operador $and)
+<br> **8.** Escribe una consulta para encontrar los restaurantes que obtuvieron una puntuación de más de 95
+<br> **9.** Escribe una consulta para encontrar los restaurantes que obtuvieron una puntuación, más de 74 pero menos de 100. 
+<br> **10.** Escriba una consulta para encontrar los restaurantes que se encuentran en el valor de latitud menor que -93.123168.
+<br> **11.** Escriba una consulta para encontrar los restaurantes que no preparan ninguna cocina de "estadounidense" y su puntaje de calificación más de 60 y una latitud menor que -60.123168. Ir al editor 
+<br> **12.** Escriba una consulta para encontrar los restaurantes que no preparan ninguna cocina de 'estadounidense' y obtuvo una puntuación de más de 74y ubicada en la longitud menor de -60.123168.  (No use el operador $and)
 <br> **13.** Escriba una consulta para encontrar los restaurantes que no preparan ninguna cocina de "estadounidense" y logre un punto de calificación "A" que no pertenece a la ciudad de Brooklyn. El documento debe mostrarse de acuerdo con la cocina en orden descendente.  
 <br> **14.** Escriba una consulta para encontrar el ID del restaurante, el nombre, el distrito y la cocina para los restaurantes que contienen 'Wil' como las tres primeras letras de su nombre. 
 <br> **15.** Escriba una consulta para encontrar el ID del restaurante, el nombre, el distrito y la cocina de los restaurantes que contienen 'ces' como las tres últimas letras de su nombre. 
@@ -60,7 +60,7 @@ El objetivo es aplicar las sentencias de MongoDB para resolver los siguientes ej
 <br> **19.** Escriba una consulta para encontrar el ID del restaurante, el nombre, el distrito y la cocina para los restaurantes que NO pertenecen al condado de Staten Island o Queens o Bronxor Brooklyn.
 <br> **20.** Escriba una consulta para encontrar el ID del restaurante, el nombre, el distrito y la cocina para los restaurantes que obtuvieron una calificación que no supera el 10. 
 <br> **21.** Escriba una consulta para encontrar el ID del restaurante, el nombre, el distrito y la cocina de los restaurantes que prepararon un plato, excepto "Americano" y "Chinees" o el nombre del restaurante comienza con la letra "Wil".  
-<br> **22.** Escriba una consulta para encontrar el ID del restaurante, el nombre y las calificaciones de los restaurantes que obtuvieron una calificación de "A" y obtuvieron 11 puntos en la fecha  "2014-08-11"
+<br> **22.** Escriba una consulta para encontrar el ID del restaurante, el nombre y las calificaciones de los restaurantes que obtuvieron una calificación de "A" y obtuvieron 11 puntos en la fecha  "2014-08-01"
 <br> **23.** Escriba una consulta para encontrar el ID del restaurante, el nombre y las calificaciones de los restaurantes en los que el segundo elemento de la matriz de calificaciones contiene una calificación de "A" y una puntuación de 9 en una fecha  "2014-08-11Z"
 <br> **24.** Escriba una consulta para encontrar el Id. Del restaurante, el nombre, la dirección y la ubicación geográfica de los restaurantes donde el segundo elemento de la matriz de coordenadas contiene un valor que es más de 42 y hasta 52. 
 <br> **25.** Escriba una consulta para organizar el nombre de los restaurantes en orden ascendente junto con todas las columnas. 
