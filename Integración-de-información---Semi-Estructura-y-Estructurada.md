@@ -99,7 +99,7 @@ Se tiene como objetivo analizar la información que acabos de modelar y obtener 
 ### 2. Identifique origen de valores nulos
 * Creee una nueva pagina
 * Realice una comparación para identificar el porque de los valores nulos
-* Conectarse directamente a MongoDB y obtener la ifnformación de paises 👍 
+* Conectarse directamente a MongoDB y obtener la información de países 👍 
 <br> 1. Crear una conexión ODBC en tu computador , siguiendo las siguientes [Instrucciones creación conector a MongoDB](https://docs.atlas.mongodb.com/tutorial/create-system-dsn/)
 <br> 2. Cargar los datos con Power BI, siguiendo las siguientes [Instrucciones Power BI](https://docs.atlas.mongodb.com/tutorial/connect-bic-powerbi/)
  
