@@ -29,80 +29,22 @@ Si se analiza esta pagina pagina https://en.wikipedia.org/wiki/ISO_3166-1 , vamo
 * Cambie el nombre de las columnas por cod_pais y nombre_pais
 
 
-## 3. Conectarse a una base de datos NoSQL
+## 3. Conectarse a una base de datos SQL
 
- * Se selecciona el tipo de conector adecuado como se ve a continuación:
+* Ir a **Get Data** y seleccionar **Azure SQL database**
+* Server: **masds.database.windows.net** y presionamos OK 
+* Seleccionamos la tabla **informacion_paises**
+ 
+* Usuario / Password: consulta / 11Colombia? 
 
-![](https://github.com/ejerciciosmasdatascience/prueba/blob/master/Poblacion/pop4.png?raw=true)
-
-* Se definen los datos de conexión 
-
-![](https://github.com/ejerciciosmasdatascience/prueba/blob/master/Poblacion/pop5.png?raw=true)
-
-* Se escribe la constraseña :
-
-**xq2FJ7rPWjVf5ozD1h9qYgnZranMITRlnTxMWcuVEoovBjLKW1xD6wju5LnHWv5yqf0W6vlifu3rA9BYOQOT0w==**
-
-
-![](https://github.com/ejerciciosmasdatascience/prueba/blob/master/Poblacion/pop6.png?raw=true)
-
-## 4. Se selecciona la collection (tabla) a cargar
-
-![](https://github.com/ejerciciosmasdatascience/prueba/blob/master/Poblacion/pop7.png?raw=true)
-
-* Se cargan los datos
-
-## 5. Se navega por la data anidada 
-
-* Se expande la columna y se selecciona el valor  $v
-
-![](https://github.com/ejerciciosmasdatascience/prueba/blob/master/Poblacion/pop8.png?raw=true)
-
-* Se repite lo mismo que se realizo en el punto anterior, en donde básicamente se expanden y se seleccona el $v, para obtener los valores anidados. 
-
-![](https://github.com/ejerciciosmasdatascience/prueba/blob/master/Poblacion/pop9.png?raw=true)
-
-## 6. Se tranforma la data para dejarla en un modelo de datos 
-
-Debido a que los años vienen anidados como columnas (1961, 1962,...)  es necesario realizar una conversión para volverlo como una sola columna que sea el año 
-* Se expande la columna Country Code y se selecciona el $v
-
-![](https://github.com/ejerciciosmasdatascience/prueba/blob/master/Poblacion/pop10.png?raw=true)
-
-* Se eliminan columnas innecesarias como es Document.$v._id que contiene el identificador unico del documento y no lo requerimos para el ejercicio
-* Se elimina la columna Document.$v.2017 ya que no contiene valores 
-* Ahora se selecciona la columna de Country Code, y se procede a realizar un pivoteo de las demás columnas , para lo cual nos dirigimos a la petaña Transform , se selecciona la opcion Unpivot Columns 
-* Una vez alli se selecciona Unpivot Other columns 
-![](https://github.com/ejerciciosmasdatascience/prueba/blob/master/Poblacion/pop11.png?raw=true)
-
-* Como resultado la data queda transpuesta, donde el atributo es el año y Value el de la población 
-![](https://github.com/ejerciciosmasdatascience/prueba/blob/master/Poblacion/pop12.png?raw=true)
-
-* Se expande el $v de Value para obtener el valor de la población y se convierte en valor numerico
-* Se extrae de la columna de año todo  lo que este después del $v. y se cambie el formato a numérico
-* Se cambian los nombres de las columnas a referentes logicos como Country Code, anio y población
-
-![](https://github.com/ejerciciosmasdatascience/prueba/blob/master/Poblacion/pop13.png?raw=true)
-
-* Se aplican los cambios 
-**Nota:** Pueden aparecer 277 de errores en la carga
-
-## 7. Se crea la relación entre los dos objetos de datos
+## 4. Se crea la relación entre los dos objetos de datos
 
 * Se accede al modelo Entidad relación 
 
-![](https://github.com/ejerciciosmasdatascience/prueba/blob/master/Poblacion/pop14.png?raw=true)
+![](https://raw.githubusercontent.com/masdatascience/NOSql/master/PBI-P4.png)
 
-* Se realiza la relación entre las tablas por los campos Country Code y Alpha-3 code 
+* Se realiza la relación entre las tablas por los campos pais y English short name (using title case)
 
-## 8. Conexión a base de datos SQL
-
-De igual forma vamos a proceder a ingresar a la basa de datos estructurada para integrar la información de los paises. 
-
-* Servidor: masds.database.windows.net 
-* Usuario: consulta
-* Contraseña: 11Colombia? 
-* Se accede a la información de la tabla dbo.informacion_paises y realice el mismo procedimiento de integración de los datos como se realizo con NoSQL
 
 ***
 
@@ -157,7 +99,9 @@ Se tiene como objetivo analizar la información que acabos de modelar y obtener 
 ### 2. Identifique origen de valores nulos
 * Creee una nueva pagina
 * Realice una comparación para identificar el porque de los valores nulos
-
+* Conectarse directamente a MongoDB y obtener la ifnformación de paises 👍 
+<br> 1. Crear una conexión ODBC en tu computador , siguiendo las siguientes [Instrucciones creación conector a MongoDB](https://docs.atlas.mongodb.com/tutorial/create-system-dsn/)
+<br> 2. Cargar los datos con Power BI, siguiendo las siguientes [Instrucciones Power BI](https://docs.atlas.mongodb.com/tutorial/connect-bic-powerbi/)
  
 
 
