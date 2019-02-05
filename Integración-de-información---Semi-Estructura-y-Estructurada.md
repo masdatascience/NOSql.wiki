@@ -35,7 +35,7 @@ Si se analiza esta pagina pagina https://en.wikipedia.org/wiki/ISO_3166-1 , vamo
 * Server: **masds.database.windows.net** y presionamos OK 
 * Seleccionamos la tabla **informacion_paises**
  
-* Usuario / Password: consulta / 11Colombia? 
+* Usuario / Password: elsuaruio/ 11Colombia? 
 
 ## 4. Se crea la relación entre los dos objetos de datos
 
