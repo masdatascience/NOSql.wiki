@@ -21,7 +21,7 @@ El objetivo es aplicar los conocimientos de consultas en la base de datos descri
 3. Se adiciona la siguiente URI
 
 ***
-mongodb+srv://<username>:<password>@clasesjulian-zth9r.mongodb.net/test
+mongodb+srv://<usuario>:<contraseña>@clasesjulian-zth9r.mongodb.net/test
 clases/Colombia2018
 
 
