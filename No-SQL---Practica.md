@@ -24,6 +24,10 @@ El objetivo es aplicar los conocimientos de consultas en la base de datos descri
 mongodb+srv://<username>:<password>@clasesjulian-zth9r.mongodb.net/test
 clases/Colombia2018
 
+
+mongodb+srv://<username>:<password>@clasesjulian-zth9r.mongodb.net/test
+
+
 ***
 
 ![](https://raw.githubusercontent.com/masdatascience/NOSql/master/3T-P2.png)
