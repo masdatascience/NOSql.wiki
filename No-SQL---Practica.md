@@ -43,6 +43,17 @@ mongodb+srv://<username>:<password>@clasesjulian-zth9r.mongodb.net/test
 
 ## Paso 2: Juguemos con MongoDB 
 
+### Ejemplos adicionales
+Seleccionar datos 
+<br> db.Analisis_familiar.find( {} )
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
+
 El objetivo es aplicar las sentencias de MongoDB para resolver los siguientes ejercicios
 <br>**1.** Escriba una consulta para mostrar todos los documentos de la colección 
 <br> **2.** Escriba una consulta para mostrar los campos restaurant_id, name, borough y cuisine 
