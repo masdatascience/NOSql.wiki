@@ -44,13 +44,17 @@ mongodb+srv://<username>:<password>@clasesjulian-zth9r.mongodb.net/test
 ## Paso 2: Juguemos con MongoDB 
 
 ### Ejemplos adicionales
-Seleccionar datos 
-<br> db.Analisis_familiar.find( {} )
-<br>
-<br>
-<br>
-<br>
-<br>
+**Seleccionar datos**
+<br> seleccionar todo : db.Analisis_familiar.find( {} )
+<br> filtrar por genero : db.Analisis_familiar.find( { gender: ‘female’ } )
+<br> utilizar IN : db.Analisis_familiar.find( {    family: { $in: [ 3, 5 ] } }
+<br> seleccionar campos especificos : db.Analisis_familiar.find( {{gender: "female" }, {family: 1, father: 1, mother:1 }
+                                      1:incluye campo , 0 excluye campo
+<br> Condicional AND: db.Analisis_familiar.find( {      gender: ‘female’, family: { $lt: 5}  } )
+<br> Condicional OR: db.Analisis_familiar.find( { gender: ‘female’, family: { $lt: 5}  } )
+<br> 
+<br> 
+<br> 
 
 
 
