@@ -44,18 +44,25 @@ mongodb+srv://<username>:<password>@clasesjulian-zth9r.mongodb.net/test
 ## Paso 2: Juguemos con MongoDB 
 
 ### Ejemplos adicionales
-**Seleccionar datos**
-<br> seleccionar todo : db.Analisis_familiar.find( {} )
-<br> filtrar por genero : db.Analisis_familiar.find( { gender: ‘female’ } )
-<br> utilizar IN : db.Analisis_familiar.find( {    family: { $in: [ 3, 5 ] } }
-<br> seleccionar campos especificos : db.Analisis_familiar.find( {{gender: "female" }, {family: 1, father: 1, mother:1 }
+#### **Seleccionar datos**
+<br> **seleccionar todo :** db.Analisis_familiar.find( {} )
+<br> **filtrar por genero :** db.Analisis_familiar.find( { gender: ‘female’ } )
+<br> **utilizar IN :** db.Analisis_familiar.find( {    family: { $in: [ 3, 5 ] } }
+<br> **seleccionar campos especificos:** db.Analisis_familiar.find( {{gender: "female" }, {family: 1, father: 1, mother:1 }
                                       1:incluye campo , 0 excluye campo
-<br> Condicional AND: db.Analisis_familiar.find( {      gender: ‘female’, family: { $lt: 5}  } )
-<br> Condicional OR: db.Analisis_familiar.find( { gender: ‘female’, family: { $lt: 5}  } )
-<br> 
-<br> 
-<br> 
-
+<br> **Condicional AND:** db.Analisis_familiar.find( {      gender: ‘female’, family: { $lt: 5}  } )
+<br> **Condicional OR:** db.Analisis_familiar.find( { gender: ‘female’, family: { $lt: 5}  } )
+<br> **LIKE:** db.Analisis_familiar.find( {} ).sort({gender:1})  Si es desc es valor es -1
+<br> **Contar:** db.Analisis_familiar.count()
+<br> **DISTINCT:**db.Analisis_familiar. distinct(gender)
+<br> **ANIDADAS 1:** db.Restaurantes.find( { "address.building": "1007"   } )
+<br> **ANIDADAS 2:** db. Restaurantes.find({ "address.coord.0": { $lt: -73} )
+<br> ** Valores :** lt es < , $lte es <= , gt > , gte >= , neq es <>
+<br> **Crear collections :** db.createCollection("estudiantes")
+<br> db.estudiantes.insertOne( {
+     id_est: 1234,
+     nombre: “Julian”,
+     edad: 98 } )
 
 
 El objetivo es aplicar las sentencias de MongoDB para resolver los siguientes ejercicios
