@@ -1,5 +1,49 @@
 # Bienvenidos al Mundo Python!
 
+
+## Practica 0
+Se presentan a continuación unas sentencias con errores, el objetivo es que las corrijan :
+
+dict1 = ['name' : ['Munir','Carles','Dorian'], ages : [9,27,87]]
+
+platforms = ['PS4', 'iOS', 'Android','PC']
+versions = [1.2,1.2,1.1,1.0]
+database = dict{platforms : versions}
+
+users = {'ID' : [123321,8976321], 'username': ['lamb018','xix112']}
+drop users['ID']
+
+integer_numbers = {-5,-4,-3,-2,-1,0,1,2,3,4,5}
+positive_numbers = {1,2,3,4,5}
+negative_numbers = {-5,-4,-3,-2,-1}
+integer_numbers.is_superset(positive_numbers)
+
+-5 is in integer_numbers
+
+numbers = x for x in range(10)
+
+def function:
+    print('This is a function')
+
+def sum(a,b=0,c):
+    return a+b+c
+
+f = lambda : len(x)
+f(['PS4', 'iOS', 'Android','PC'])
+
+open('lista_compra.txt') as f:
+for line in f:
+    print(line)
+
+
+# asumir que existe un archivo 'lista_compra.txt' en donde reside el notebook
+names = ['Alfred','James','Peter','Harvey']
+with open('lista_compra.txt','r') as f:
+    for name in names:
+        f.write(name)
+
+
+
 ## Actividad 1 
 
 El enfoque de la actividad es poner en practica sus conocimientos básicos adquiridos en Python.
