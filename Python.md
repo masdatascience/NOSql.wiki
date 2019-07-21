@@ -13,10 +13,10 @@ Los pasos de la actividad son :
 ***
 
 Para los que utilizan Google Colab y desean utilizar un archivo integren este código, el cual les permite usar archivos que estan directamente en gdrive. 
-
-from google.colab import drive
-drive.mount('/content/drive')
-
+<br>
+<br>from google.colab import drive 
+<br>drive.mount('/content/drive')
+<br>
 
 ***
 La mejor practica es definir una variable de directorio donde estarán sus archivos, puede ser la siguiente :
