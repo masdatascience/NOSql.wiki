@@ -14,6 +14,8 @@ El objetivo es aplicar los conocimientos de consultas en la base de datos descri
 
 ![](https://raw.githubusercontent.com/masdatascience/NOSql/master/3T-Ambiente.png)
 
+[Robot3T - NoSQL Gestor alterno](https://download-test.robomongo.org/windows/robo3t-1.3.1-windows-x86_64-7419c406.zip)
+
 ### 3. Crear conexión a MongoDB
 1. Se crea conexión
 2. Se usa la opcion **FROM URI**
@@ -66,9 +68,9 @@ mongodb+srv://<username>:<password>@clasesjulian-zth9r.mongodb.net/test
 
 
 El objetivo es aplicar las sentencias de MongoDB para resolver los siguientes ejercicios
-<br>**1.** Escriba una consulta para mostrar todos los documentos de la colección 
+<br> **1.** Escriba una consulta para mostrar todos los documentos de la colección 
 <br> **2.** Escriba una consulta para mostrar los campos restaurant_id, name, borough y cuisine 
-<br> **3.** Escriba una consulta para mostrar los campos restaurant_id, name, borough and cuisine, pero excluya el campo _id 
+<br> **3.** Escriba una consulta para mostrar los campos restaurant_id, name, borough and cuisine, pero excluya el campo_id 
 <br> **4.** Escriba una consulta para mostrar los campos restaurant_id, name, borough y zip code, pero excluya el campo id  
 <br> **5.** Escriba una consulta para mostrar todos los restaurantes que se encuentra en el barrio Bronx 
 <br> **6.** Escriba una consulta para mostrar los primeros 10 restaurantes que se encuentran en el distrito Bronx.  
@@ -97,5 +99,5 @@ El objetivo es aplicar las sentencias de MongoDB para resolver los siguientes ej
 <br> **29.** Escriba una consulta que seleccionará todos los documentos en la colección de restaurantes donde el valor del campo coord es Doble. 
 <br> **30.** Escriba una consulta que seleccionará el Id., El nombre y las calificaciones de los restaurantes para los restaurantes que devuelven 0 como resto después de dividir la puntuación por 7. 
 <br> **31.** Escriba una consulta para encontrar el nombre, el municipio, la longitud, la actitud y la cocina del restaurante para esos restaurantes que contengan 'mon' como tres letras en algún lugar de su nombre. 
-<br> **32.** Escriba una consulta de MongoDB para encontrar el nombre del restaurante, el municipio, la longitud y la latitud y la cocina para los restaurantes que contienen 'Mad' como las tres primeras letras de su nombre. Ir al editor
+<br> **32.** Escriba una consulta de MongoDB para encontrar el nombre del restaurante, el municipio, la longitud y la latitud y la cocina para los restaurantes que contienen 'Mad' como las tres primeras letras de su nombre. 
  
