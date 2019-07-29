@@ -72,7 +72,7 @@ El objetivo es aplicar las sentencias de MongoDB para resolver los siguientes ej
 <br> **2.** Escriba una consulta para mostrar los campos restaurant_id, name, borough y cuisine 
 <br> **3.** Escriba una consulta para mostrar los campos restaurant_id, name, borough and cuisine, pero excluya el campo_id 
 <br> **4.** Escriba una consulta para mostrar los campos restaurant_id, name, borough y zip code, pero excluya el campo id  
-<br> **5.** Escriba una consulta para mostrar todos los restaurantes que se encuentra en el barrio Bronx 
+ **5.** Escriba una consulta para mostrar todos los restaurantes que se encuentra en el barrio Bronx 
 <br> **6.** Escriba una consulta para mostrar los primeros 10 restaurantes que se encuentran en el distrito Bronx.  
 <br> **7.** Escriba una consulta para mostrar los siguientes 10 restaurantes después de omitir los primeros 10 que se encuentran en el barrio Bronx   
 <br> **8.** Escribe una consulta para encontrar los restaurantes que obtuvieron una puntuación de más de 95
